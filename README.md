@@ -4,7 +4,7 @@ Aplicação estática publicada em um **Azure Web App (Linux, Node 20)**. A infr
 
 ## 🔗 Aplicação publicada
 
-**URL:** https://SEU-APP-NAME.azurewebsites.net  <!-- substitua pelo valor da variável APP_NAME -->
+**URL:** https://substitutiva-paulo-luchini.azurewebsites.net
 
 A página mostra o **commit**, o **número da execução do workflow** e a **data da publicação**, o que permite confirmar qual versão está no ar.
 
