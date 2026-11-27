@@ -1,0 +1,27 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Credenciais e ambiente local
+.env
+.env.*
+*.pem
+*.pfx
+*.publishsettings
+
+# Node / SO
+node_modules/
+.DS_Store
+Thumbs.db

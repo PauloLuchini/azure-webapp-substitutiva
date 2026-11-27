@@ -1,0 +1,13 @@
+{
+  "name": "azure-webapp-substitutiva",
+  "version": "1.0.0",
+  "description": "Aplicação estática publicada no Azure Web App via GitHub Actions",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avaliação Substitutiva · Azure Web App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">Avaliação Substitutiva · FIAP</p>
+    <h1>Aplicação publicada no Azure Web App</h1>
+    <p class="lead">
+      Infraestrutura provisionada com <strong>Terraform</strong> e publicação
+      automatizada com <strong>GitHub Actions</strong>.
+    </p>
+
+    <!-- Altere esta mensagem e faça push para ver a automação atualizar o site -->
+    <p class="message">Versão 1 da aplicação.</p>
+
+    <section class="pipeline">
+      <div class="step"><span>1</span>Push no GitHub</div>
+      <div class="arrow">→</div>
+      <div class="step"><span>2</span>Terraform provisiona</div>
+      <div class="arrow">→</div>
+      <div class="step"><span>3</span>Deploy no Web App</div>
+    </section>
+
+    <dl class="build">
+      <div><dt>Commit</dt><dd id="commit">…</dd></div>
+      <div><dt>Execução do workflow</dt><dd id="run">…</dd></div>
+      <div><dt>Publicado em</dt><dd id="deployed">…</dd></div>
+    </dl>
+  </main>
+
+  <script>
+    fetch("version.json", { cache: "no-store" })
+      .then((r) => r.json())
+      .then((v) => {
+        document.getElementById("commit").textContent = v.commit;
+        document.getElementById("run").textContent = "#" + v.runNumber;
+        document.getElementById("deployed").textContent = v.deployedAt;
+      })
+      .catch(() => {
+        document.getElementById("commit").textContent = "indisponível";
+      });
+  </script>
+</body>
+</html>
